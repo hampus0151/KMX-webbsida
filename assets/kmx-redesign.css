@@ -357,12 +357,12 @@ li {
 
 .km-mnav {
   top: var(--header-h, 72px);
-  background: #111111;
-  color: #FFFFFF;
+  background: var(--alt);
+  color: var(--ink);
 }
 
 .km-mnav__lista > li {
-  border-color: rgba(255, 255, 255, .12);
+  border-color: var(--line);
 }
 
 .km-mnav__lista a,
@@ -375,7 +375,7 @@ li {
 
 .km-mnav__lista ul a {
   min-height: 44px;
-  color: #111111;
+  color: var(--ink);
   justify-content: center;
   text-align: center;
   font-size: 15px;
@@ -384,14 +384,14 @@ li {
 
 .km-mnav__lista ul {
   margin: 0 12px 12px;
-  border: 1px solid #E6E4DF;
+  border: 1px solid var(--line);
   border-radius: 12px;
-  background: #F7F7F7;
+  background: var(--white);
   overflow: hidden;
 }
 
 .km-mnav__lista ul li + li {
-  border-top: 1px solid #E6E4DF;
+  border-top: 1px solid var(--line);
 }
 
 .km-mnav__grupp::after {
@@ -429,6 +429,10 @@ li {
 
 .km-hh__txt {
   max-width: 900px;
+}
+
+.km-hh__copy--compact {
+  display: none;
 }
 
 .km-hh .km-h1,
@@ -1322,6 +1326,14 @@ li {
 }
 
 @media (max-width: 980px) {
+  .km-hh__copy--wide {
+    display: none;
+  }
+
+  .km-hh__copy--compact {
+    display: inline;
+  }
+
   .km-nav__bar {
     min-height: 72px;
   }

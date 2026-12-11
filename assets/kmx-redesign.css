@@ -1302,11 +1302,12 @@ li {
 }
 
 [data-samtycke]:not(script) {
-  border: 1px solid rgba(212, 162, 76, .35);
-  border-radius: 12px;
-  background: #111111;
-  color: #FFFFFF;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, .28);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--acc);
+  border-radius: var(--r-kort);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--skugga);
 }
 
 [data-samtycke] p,
@@ -1315,9 +1316,42 @@ li {
 }
 
 [data-samtycke] a {
+  color: var(--acc-t);
   text-decoration: underline;
   text-decoration-color: var(--acc);
   text-underline-offset: 3px;
+}
+
+[data-samtycke] .km-cb4__k button {
+  border: 1px solid var(--line);
+  border-radius: var(--btn-radius);
+  background: var(--alt);
+  color: var(--ink);
+}
+
+[data-samtycke] .km-cb4__k button[data-samtycke-ok],
+[data-samtycke] .km-cb4__k button[data-samtycke-alla] {
+  border-color: var(--acc);
+  background: var(--acc);
+  color: #111111;
+}
+
+[data-samtycke] .km-cb4__k .km-cb4__a {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--ink);
+}
+
+[data-samtycke] .km-cb4__val {
+  border-top-color: var(--line);
+}
+
+[data-samtycke] .km-cb4__alltid {
+  color: var(--acc-t);
+}
+
+[data-samtycke] .km-cb4__info {
+  color: var(--body);
 }
 
 :focus-visible {

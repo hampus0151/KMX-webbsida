@@ -273,12 +273,11 @@ li {
 }
 
 .km-mm {
-  padding: 18px 22px 22px;
-  border: 1px solid rgba(255, 255, 255, .08);
-  border-top: 2px solid var(--acc);
-  border-radius: 0 0 12px 12px;
-  background: #111111;
-  box-shadow: var(--skugga-meny);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .km-mm ul {
@@ -300,57 +299,60 @@ li {
   padding: 10px 12px;
   border-radius: 7px;
   background: transparent;
-  color: #FFFFFF;
+  color: #111111;
+  text-align: center;
   font-size: 14px;
   transition: background-color .2s ease, color .2s ease;
 }
 
 .km-mm ul a:hover,
 .km-mm ul a:focus-visible {
-  background: rgba(212, 162, 76, .12);
-  color: var(--acc);
+  background: #EDEBE7;
+  color: var(--acc-t);
 }
 
 .km-mm ul a.km-mm__alla {
   background: transparent;
-  color: #FFFFFF;
+  color: #111111;
 }
 
 .km-mm ul a.km-mm__alla:hover {
-  background: rgba(212, 162, 76, .12);
-  color: var(--acc);
+  background: #EDEBE7;
+  color: var(--acc-t);
 }
 
 .km-nav .km-mm ul.km-mm__lista {
-  border-color: rgba(255, 255, 255, .12);
-  background: #111111;
+  border-color: #E6E4DF;
+  background: #F7F7F7;
 }
 
 .km-nav .km-mm__lista li + li {
-  border-top: 1px solid rgba(255, 255, 255, .1);
+  border-top: 1px solid #E6E4DF;
 }
 
 .km-nav .km-mm ul.km-mm__lista a {
   border-radius: 7px;
   background: transparent;
-  color: #FFFFFF;
+  color: #111111;
+  justify-content: center;
+  text-align: center;
   font: 600 14px/1.35 var(--f-body);
 }
 
 .km-nav .km-mm ul.km-mm__lista a:hover,
 .km-nav .km-mm ul.km-mm__lista a:focus-visible,
 .km-nav .km-mm ul.km-mm__lista a[aria-current="page"] {
-  background: rgba(212, 162, 76, .12);
-  color: var(--acc);
+  background: #EDEBE7;
+  color: var(--acc-t);
 }
 
 .km-nav .km-mm ul.km-mm__lista a.km-mm__alla {
-  color: #FFFFFF;
+  color: #111111;
   font-weight: 700;
 }
 
 .km-nav .km-mm ul.km-mm__lista a.km-mm__alla:hover {
-  color: var(--acc);
+  color: var(--acc-t);
 }
 
 .km-mnav {
@@ -373,9 +375,23 @@ li {
 
 .km-mnav__lista ul a {
   min-height: 44px;
-  color: #D8D6D0;
+  color: #111111;
+  justify-content: center;
+  text-align: center;
   font-size: 15px;
   font-weight: 500;
+}
+
+.km-mnav__lista ul {
+  margin: 0 12px 12px;
+  border: 1px solid #E6E4DF;
+  border-radius: 12px;
+  background: #F7F7F7;
+  overflow: hidden;
+}
+
+.km-mnav__lista ul li + li {
+  border-top: 1px solid #E6E4DF;
 }
 
 .km-mnav__grupp::after {

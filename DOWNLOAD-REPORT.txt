@@ -1,0 +1,33 @@
+KMX Entreprenad - local website archive
+Downloaded: 2026-12-11
+Source: https://kmx-entreprenad.vercel.app/
+
+Sitemap and crawl
+- 49 internal URLs were listed in the sitemap; 51 HTML pages were saved after discovering two additional linked policy pages.
+- The Vercel sitemap was available (HTTP 200). Its loc entries use kmxentreprenad.se and were mapped to matching paths on the requested Vercel host.
+- robots.txt points to https://kmxentreprenad.se/sitemap.xml; that address returned HTTP 404 during the check.
+
+Downloaded files
+- 51 HTML pages
+- 23 CSS files
+- 9 JavaScript files
+- 158 image/icon files
+- 3 font files
+- 248 files total, approximately 11.7 MB
+
+Local-preview handling
+- Internal page links and local static asset references were rewritten to relative local paths.
+- Canonical/SEO metadata, external script URLs, form actions, and JavaScript/API endpoints were left unchanged.
+- Downloaded external static resources are stored under _external. External scripts remain pointed at their original URLs to preserve integrations.
+- Start a local preview from this folder with: python -m http.server 8000
+- Then open: http://127.0.0.1:8000/
+
+Unavailable resource
+- https://kmx-entreprenad.vercel.app/assets/img/hjullastare-grusad-uppfart-1100.webp - HTTP 404. It is referenced by embedded structured-data metadata; the origin did not provide the requested file. No substitute image was used.
+
+Page failures: none.
+Other resource failures: none.
+Visual redesign overlay
+- assets/kmx-redesign.css is loaded by all 51 HTML pages and centralizes the shared visual redesign.
+- Hero page headers reuse the existing km-nav.js scroll state; no JavaScript behavior was changed.
+- Responsive image preload srcsets now point to the downloaded local image variants for reliable local preview.

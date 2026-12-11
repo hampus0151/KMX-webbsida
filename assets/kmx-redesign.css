@@ -570,8 +570,15 @@ li {
 }
 
 .km-h4--no-image .km-h4__txt {
+  justify-items: center;
   padding: 104px var(--gutter) 32px;
+  text-align: center;
   color: var(--ink);
+}
+
+.km-h4--no-image .km-bs1 ol,
+.km-h4--no-image .km-btns {
+  justify-content: center;
 }
 
 .km-h4--no-image .km-h1,
@@ -583,11 +590,13 @@ li {
 
 .km-h4--no-image .km-h1 {
   max-width: 22ch;
+  margin-inline: auto;
   font-size: clamp(38px, 4vw, 56px);
 }
 
 .km-h4--no-image .km-lead {
   max-width: 68ch;
+  margin-inline: auto;
   color: var(--body);
 }
 
